@@ -7,5 +7,5 @@ export default defineConfig({
   // Allows the app to work correctly
   // when deployed as a GitHub Pages
   // project site.
-  base: "./",
+  base: "/social-security-calculator/",
 });
